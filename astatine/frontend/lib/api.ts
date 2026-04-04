@@ -1,0 +1,1 @@
+export const API = "https://astatine-backend.up.railway.app"
